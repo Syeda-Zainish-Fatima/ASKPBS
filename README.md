@@ -103,4 +103,4 @@ Source code is not public at this time. For access or questions, contact: [syeda
 ## Authors & Collaborators
 
 - **Syeda Zainish Fatima Abbas** — [GitHub (@Syeda-Zainish-Fatima)](https://github.com/Syeda-Zainish-Fatima)
-- **SyedZeerak** — [GitHub (@SyedZeerak)](https://github.com/SyedZeerak)
+- **Syed Wajdan Zeerak** — [GitHub (@SyedZeerak)](https://github.com/SyedZeerak)
