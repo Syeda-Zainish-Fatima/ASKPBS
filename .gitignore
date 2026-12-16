@@ -1,0 +1,9 @@
+*
+!README.md
+!LICENSE
+!.gitignore
+!docs/
+!docs/**
+!assets/
+!assets/**
+
