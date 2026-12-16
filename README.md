@@ -100,6 +100,7 @@ Source code is not public at this time. For access or questions, contact: [syeda
 - **GitHub:** [Syeda-Zainish-Fatima](https://github.com/Syeda-Zainish-Fatima)
 - **LinkedIn:** [www.linkedin.com/in/syeda-zainish-fatima-abbas-3590b4262]
 
-## Author
+## Authors & Collaborators
 
-Syeda Zainish Fatima Abbas
+- **Syeda Zainish Fatima Abbas** — [GitHub (@Syeda-Zainish-Fatima)](https://github.com/Syeda-Zainish-Fatima)
+- **SyedZeerak** — [GitHub (@SyedZeerak)](https://github.com/SyedZeerak)
