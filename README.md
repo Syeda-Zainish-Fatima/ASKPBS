@@ -92,9 +92,19 @@ Working prototype. Source code is currently private.
 
 ## Screenshots
 
-Screenshots coming soon.
+### 1. Chat Interface, Quick Access Sidebar & Data Stories
+![AskPBS Chat Interface and Quick Access Sidebar](assets/ui-sidebar-quick-access.jpg)
 
-> *Note: Project images and visual previews will be stored in `/assets`.*
+### 2. Time-Series Trend Analysis (Line Chart)
+![Agriculture Sector Contribution to GDP Over Time Line Chart](assets/gdp-agriculture-line-chart.jpg)
+
+### 3. Multi-Series Comparison (Grouped Bar Chart)
+![School Attendance by Province and Gender Bar Chart](assets/literacy-attendance-bar-chart.jpg)
+
+### 4. Grounded Non-Hallucination Refusal (Missing Indicator Handling)
+![Grounded Refusal Response When Indicator Is Not Matched](assets/grounded-fallback-response.jpg)
+
+> *All showcase images are stored in [`/assets`](assets/).*
 
 ## Contact / Code Access
 
