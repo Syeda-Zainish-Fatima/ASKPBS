@@ -98,7 +98,7 @@ Screenshots coming soon.
 Source code is not public at this time. For access or questions, contact: [syedazainishfatimaabbas0@gmail.com](mailto:syedazainishfatimaabbas0@gmail.com)
 
 - **GitHub:** [Syeda-Zainish-Fatima](https://github.com/Syeda-Zainish-Fatima)
-- **LinkedIn:** [Add your LinkedIn profile URL]
+- **LinkedIn:** [www.linkedin.com/in/syeda-zainish-fatima-abbas-3590b4262]
 
 ## Author
 
